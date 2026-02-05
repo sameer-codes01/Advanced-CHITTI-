@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+test_env/
+debug_gemini.py
+list_models.py
+gemini_debug.log
