@@ -1,4 +1,4 @@
-# Gemini File System Robot 🤖
+# Advanced-CHITTI- (Gemini File System Robot) 🤖
 
 This Python program uses Google's Gemini AI to execute file system commands using natural language. You can ask it to find files, count them, or organize them into folders.
 
@@ -28,5 +28,5 @@ python main.py
 
 ## Notes
 
-- The robot uses `gemini-1.5-flash` for efficiency.
+- The robot uses `gemini-1.5-flash` for efficiency and free-tier compatibility.
 - Files are moved, not copied, so be careful with "Move" commands!
